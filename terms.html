@@ -2,93 +2,232 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Conditions d'utilisation — Elynt</title>
-  <style>
-    body { margin:0; background:#10121b; color:#f3f4f8; font-family:Arial,sans-serif; line-height:1.7; }
-    main { max-width:850px; margin:auto; padding:35px 22px; }
-    h1,h2 { color:#a78bfa; }
-    a { color:#b9a2ff; }
-    section { background:#191c29; border:1px solid #303448; border-radius:12px; padding:20px; margin:18px 0; }
-    footer { color:#858a9d; margin-top:35px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090912">
+<title>Conditions d'utilisation — Elynt</title>
+<style>
+:root {
+  --bg:#090912; --surface:#121321; --text:#f5f4ff;
+  --muted:#a6a6bd; --purple:#a12cff; --blue:#00c8e8;
+}
+* { box-sizing:border-box; }
+body {
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:Inter,Segoe UI,Arial,sans-serif; line-height:1.75;
+}
+a { color:#c99aff; text-decoration:none; }
+a:hover { text-decoration:underline; }
+header {
+  border-bottom:1px solid #ffffff15;
+  padding:17px 22px; background:#090912ee;
+}
+.nav {
+  max-width:900px; margin:auto; display:flex;
+  align-items:center; justify-content:space-between; gap:15px;
+}
+.brand { color:white; font-size:20px; font-weight:800; }
+main { max-width:900px; margin:auto; padding:45px 22px 70px; }
+.back { color:#c99aff; font-size:14px; }
+.tag {
+  display:inline-block; padding:6px 12px; border-radius:30px;
+  color:#d5a5ff; background:#a12cff20;
+  border:1px solid #a12cff55; font-size:12px; font-weight:bold;
+}
+h1 { font-size:clamp(34px,6vw,48px); line-height:1.15; margin:18px 0 8px; }
+h2 { color:#c99aff; font-size:21px; margin:0 0 12px; }
+.intro { color:var(--muted); margin-bottom:35px; }
+article {
+  background:var(--surface); border:1px solid #ffffff12;
+  border-radius:15px; padding:24px; margin:17px 0;
+}
+article p, article li { color:#c3c3d3; }
+article ul { padding-left:22px; }
+footer {
+  border-top:1px solid #ffffff15; padding:25px 22px;
+  color:var(--muted); font-size:13px;
+}
+.footer-inner {
+  max-width:900px; margin:auto; display:flex;
+  justify-content:space-between; flex-wrap:wrap; gap:15px;
+}
+</style>
 </head>
 <body>
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">Elynt</a>
+    <a href="index.html">← Retour à l'accueil</a>
+  </div>
+</header>
+
 <main>
-  <a href="index.html">← Accueil</a>
+  <span class="tag">DOCUMENT OFFICIEL</span>
   <h1>Conditions d'utilisation</h1>
-  <p>Dernière mise à jour : 3 décembre 2026</p>
+  <p class="intro">
+    Dernière mise à jour : 3 décembre 2026<br>
+    Version concernée : Elynt bêta 0.75
+  </p>
 
-  <section>
-    <h2>1. Présentation</h2>
+  <article>
+    <h2>1. Présentation du service</h2>
     <p>
-      Elynt est un bot Discord développé et exploité par
-      Neloxy Studio, créé par Vurtox. La version actuelle
-      est la version bêta 0.75.
+      Elynt est un bot destiné à la plateforme Discord.
+      Il est développé par Neloxy Studio et créé par Vurtox.
     </p>
-  </section>
-
-  <section>
-    <h2>2. Acceptation</h2>
     <p>
-      En ajoutant ou en utilisant Elynt sur un serveur Discord,
-      vous acceptez les présentes conditions ainsi que la
-      politique de confidentialité.
+      Il propose notamment des fonctionnalités de modération,
+      des mini-jeux, un système de tickets, un système de niveaux
+      et d'expérience ainsi qu'un panel de configuration intégré
+      à Discord.
     </p>
-  </section>
+  </article>
 
-  <section>
-    <h2>3. Utilisation du bot</h2>
+  <article>
+    <h2>2. Acceptation des conditions</h2>
     <p>
-      Elynt doit être utilisé conformément aux conditions
-      d'utilisation de Discord et aux lois applicables.
-      Toute utilisation abusive, frauduleuse ou destinée
-      à perturber le fonctionnement du bot est interdite.
+      L'ajout ou l'utilisation d'Elynt implique la prise de
+      connaissance des présentes conditions et de la politique
+      de confidentialité.
     </p>
-  </section>
-
-  <section>
-    <h2>4. Modération des serveurs</h2>
     <p>
-      Les propriétaires et équipes de modération des serveurs
-      restent responsables des décisions prises sur leur serveur.
-      Les sanctions appliquées avec Elynt relèvent de leur gestion.
+      L'utilisation du bot doit également respecter les conditions
+      d'utilisation et les règles de Discord ainsi que les lois
+      applicables.
     </p>
-  </section>
+  </article>
 
-  <section>
-    <h2>5. Disponibilité et bêta</h2>
+  <article>
+    <h2>3. Fonctionnalités</h2>
+    <p>Selon la version et la configuration du serveur, Elynt peut proposer :</p>
+    <ul>
+      <li>Des commandes de modération permettant de bannir, expulser ou avertir des membres.</li>
+      <li>Des mini-jeux comme le chifoumi et le morpion, contre un membre ou contre le bot.</li>
+      <li>Un jeu « Devine l'image » avec les thèmes Geometry Dash, Yokai et Pokémon.</li>
+      <li>Un système de tickets pour contacter l'équipe d'un serveur.</li>
+      <li>Un système de niveaux et d'expérience.</li>
+      <li>Un panel de configuration accessible avec la commande <code>/elynt-panel</code>.</li>
+    </ul>
     <p>
-      Elynt est actuellement en version bêta. Certaines
-      fonctionnalités peuvent être modifiées, interrompues,
-      corrigées ou supprimées sans préavis.
-      Aucune disponibilité permanente n'est garantie.
+      L'automodération n'est pas proposée dans la version bêta 0.75.
+      Les fonctionnalités peuvent évoluer au fil des mises à jour.
     </p>
-  </section>
+  </article>
 
-  <section>
-    <h2>6. Évolution des conditions</h2>
+  <article>
+    <h2>4. Configuration et responsabilités des serveurs</h2>
     <p>
-      Ces conditions peuvent être modifiées au fil du
-      développement d'Elynt. La date de dernière mise à jour
-      sera indiquée sur cette page. Les changements importants
-      devront être signalés aux utilisateurs concernés.
+      Après avoir invité Elynt, le serveur doit être configuré
+      à l'aide de la commande <code>/elynt-panel</code>.
+      Cette configuration permet notamment de sélectionner :
     </p>
-  </section>
-
-  <section>
-    <h2>7. Contact</h2>
+    <ul>
+      <li>Le rôle Fondateur.</li>
+      <li>Le rôle Modérateur.</li>
+      <li>Le salon destiné aux journaux d'activité (logs).</li>
+    </ul>
     <p>
-      Pour toute question concernant ces conditions :
-      <a href="mailto:elynt.support@gmail.com">elynt.support@gmail.com</a>
+      Le salon des logs permet de recevoir les informations
+      relatives aux actions effectuées avec Elynt sur le serveur.
+      Les avertissements et certaines sanctions peuvent également
+      être notifiés à l'utilisateur concerné par message privé.
     </p>
-  </section>
+    <p>
+      Les propriétaires et équipes de modération restent responsables
+      de la configuration de leur serveur, des permissions accordées
+      et des décisions de modération prises avec le bot.
+    </p>
+  </article>
 
-  <footer>
-    © 2026 Neloxy Studio — Elynt
-    <p><a href="privacy.html">Politique de confidentialité</a></p>
-  </footer>
+  <article>
+    <h2>5. Utilisation abusive</h2>
+    <p>
+      Il est interdit d'utiliser Elynt dans le but de perturber
+      son fonctionnement, de contourner ses mécanismes de sécurité
+      ou de porter atteinte aux autres utilisateurs.
+    </p>
+    <p>
+      Les commandes de modération et de suppression doivent être
+      utilisées uniquement dans le cadre des permissions accordées
+      et des responsabilités de l'utilisateur sur le serveur.
+    </p>
+  </article>
+
+  <article>
+    <h2>6. Disponibilité et version bêta</h2>
+    <p>
+      Elynt est actuellement proposé en version bêta.
+      Son fonctionnement peut être affecté par des problèmes
+      techniques, des maintenances, des mises à jour ou des
+      incidents indépendants de notre volonté.
+    </p>
+    <p>
+      Neloxy Studio ne garantit pas une disponibilité permanente
+      du bot. Elynt peut être temporairement inaccessible,
+      présenter des dysfonctionnements ou certaines fonctionnalités
+      peuvent ne pas fonctionner correctement.
+    </p>
+    <p>
+      Les fonctionnalités existantes peuvent être modifiées,
+      améliorées, suspendues ou supprimées au cours du développement.
+    </p>
+    <p>
+      Des changements mineurs, corrections de bugs et ajustements
+      techniques peuvent être effectués sans annonce préalable.
+      Pour les changements importants susceptibles d'affecter
+      significativement les utilisateurs, Neloxy Studio fera son
+      possible pour communiquer les informations nécessaires.
+    </p>
+  </article>
+
+  <article>
+    <h2>7. Données personnelles</h2>
+    <p>
+      L'utilisation d'Elynt peut entraîner le traitement de données
+      nécessaires à ses fonctionnalités. Les catégories de données,
+      leur utilisation, leur conservation et les possibilités de
+      suppression sont décrites dans la
+      <a href="privacy.html">politique de confidentialité</a>.
+    </p>
+  </article>
+
+  <article>
+    <h2>8. Évolution des conditions</h2>
+    <p>
+      Les présentes conditions peuvent être modifiées à tout moment,
+      notamment pour tenir compte de l'évolution du bot, de ses
+      fonctionnalités ou de la réglementation applicable.
+    </p>
+    <p>
+      La date de dernière mise à jour est indiquée en haut de cette
+      page. Les changements importants devront être signalés
+      aux utilisateurs concernés dans la mesure du possible.
+    </p>
+  </article>
+
+  <article>
+    <h2>9. Contact</h2>
+    <p>
+      Pour toute question concernant Elynt ou les présentes conditions,
+      vous pouvez contacter Neloxy Studio à l'adresse :
+      <a href="mailto:elynt.support@gmail.com">elynt.support@gmail.com</a>.
+    </p>
+  </article>
+
+  <p class="intro">
+    En utilisant Elynt, vous reconnaissez avoir pris connaissance
+    de ces conditions.
+  </p>
 </main>
+
+<footer>
+  <div class="footer-inner">
+    <span>© 2026 Neloxy Studio — Elynt, créé par Vurtox</span>
+    <span>
+      <a href="index.html">Accueil</a> ·
+      <a href="privacy.html">Confidentialité</a>
+    </span>
+  </div>
+</footer>
 </body>
 </html>
