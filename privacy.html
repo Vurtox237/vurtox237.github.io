@@ -2,155 +2,432 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Politique de confidentialité — Elynt</title>
-  <style>
-    body { margin:0; background:#10121b; color:#f3f4f8; font-family:Arial,sans-serif; line-height:1.7; }
-    main { max-width:850px; margin:auto; padding:35px 22px; }
-    h1,h2 { color:#a78bfa; }
-    a { color:#b9a2ff; }
-    section { background:#191c29; border:1px solid #303448; border-radius:12px; padding:20px; margin:18px 0; }
-    footer { color:#858a9d; margin-top:35px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090912">
+<title>Politique de confidentialité — Elynt</title>
+<style>
+:root {
+  --bg:#090912; --surface:#121321; --text:#f5f4ff;
+  --muted:#a6a6bd;
+}
+* { box-sizing:border-box; }
+body {
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:Inter,Segoe UI,Arial,sans-serif; line-height:1.75;
+}
+a { color:#c99aff; text-decoration:none; }
+a:hover { text-decoration:underline; }
+header {
+  border-bottom:1px solid #ffffff15;
+  padding:17px 22px; background:#090912ee;
+}
+.nav {
+  max-width:900px; margin:auto; display:flex;
+  align-items:center; justify-content:space-between; gap:15px;
+}
+.brand { color:white; font-size:20px; font-weight:800; }
+main { max-width:900px; margin:auto; padding:45px 22px 70px; }
+.tag {
+  display:inline-block; padding:6px 12px; border-radius:30px;
+  color:#d5a5ff; background:#a12cff20;
+  border:1px solid #a12cff55; font-size:12px; font-weight:bold;
+}
+h1 { font-size:clamp(34px,6vw,48px); line-height:1.15; margin:18px 0 8px; }
+h2 { color:#c99aff; font-size:21px; margin:0 0 12px; }
+.intro { color:var(--muted); margin-bottom:35px; }
+article {
+  background:var(--surface); border:1px solid #ffffff12;
+  border-radius:15px; padding:24px; margin:17px 0;
+}
+article p, article li { color:#c3c3d3; }
+article ul { padding-left:22px; }
+.note {
+  border-left:3px solid #a12cff; padding:12px 16px;
+  background:#a12cff12; border-radius:0 9px 9px 0;
+}
+code {
+  color:#d8b5ff; background:#090912;
+  padding:3px 6px; border-radius:5px;
+}
+footer {
+  border-top:1px solid #ffffff15; padding:25px 22px;
+  color:var(--muted); font-size:13px;
+}
+.footer-inner {
+  max-width:900px; margin:auto; display:flex;
+  justify-content:space-between; flex-wrap:wrap; gap:15px;
+}
+</style>
 </head>
 <body>
-<main>
-  <a href="index.html">← Accueil</a>
-  <h1>Politique de confidentialité</h1>
-  <p>Dernière mise à jour : 3 décembre 2026</p>
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html">Elynt</a>
+    <a href="index.html">← Retour à l'accueil</a>
+  </div>
+</header>
 
-  <section>
-    <h2>1. Responsable du traitement</h2>
+<main>
+  <span class="tag">DOCUMENT OFFICIEL</span>
+  <h1>Politique de confidentialité</h1>
+  <p class="intro">
+    Dernière mise à jour : 3 décembre 2026<br>
+    Version concernée : Elynt bêta 0.75
+  </p>
+
+  <article>
+    <h2>1. Responsable et contact</h2>
     <p>
       Elynt est développé par Neloxy Studio et créé par Vurtox.
-      Pour toute question relative aux données personnelles,
-      vous pouvez écrire à :
-      <a href="mailto:elynt.support@gmail.com">elynt.support@gmail.com</a>.
+      Pour toute question concernant les données personnelles
+      ou pour exercer vos droits, vous pouvez contacter :
     </p>
-  </section>
+    <p>
+      <a href="mailto:elynt.support@gmail.com">elynt.support@gmail.com</a>
+    </p>
+    <p>
+      Dans cette politique, « Elynt » désigne le bot Discord
+      et les systèmes locaux utilisés pour faire fonctionner
+      ses fonctionnalités.
+    </p>
+  </article>
 
-  <section>
+  <article>
     <h2>2. Données susceptibles d'être traitées</h2>
     <p>
-      Selon les fonctionnalités utilisées sur un serveur,
-      Elynt peut traiter notamment :
-    </p>
-    <ul>
-      <li>Les identifiants Discord des utilisateurs et des serveurs.</li>
-      <li>Les informations nécessaires aux avertissements et bannissements.</li>
-      <li>Les raisons et dates associées aux sanctions.</li>
-      <li>Les informations nécessaires à la gestion des tickets.</li>
-      <li>Les suggestions, leurs auteurs et les votes associés.</li>
-      <li>Les données d'expérience et de niveaux.</li>
-      <li>Les informations relatives aux giveaways et participations.</li>
-      <li>Les statistiques de mini-jeux.</li>
-      <li>Les paramètres et configurations des serveurs.</li>
-    </ul>
-    <p>
-      Les données effectivement traitées dépendent des fonctionnalités
-      activées et de la version du bot.
-    </p>
-  </section>
-
-  <section>
-    <h2>3. Utilisation des données</h2>
-    <p>
-      Ces données servent au fonctionnement des fonctionnalités
-      d'Elynt : modération, gestion des serveurs, niveaux,
-      tickets, suggestions, statistiques et animations.
-    </p>
-  </section>
-
-  <section>
-    <h2>4. Conservation des données</h2>
-    <p>
-      Certaines informations sont conservées dans la base de données
-      du bot afin de permettre le fonctionnement des fonctionnalités.
-      Les durées de conservation peuvent varier selon leur nature.
-      Certaines données ne disposent actuellement pas encore
-      d'une durée de suppression automatique.
-    </p>
-  </section>
-
-  <section>
-    <h2>5. Suppression des données</h2>
-    <p>
-      Dans la version bêta 0.75, aucune fonctionnalité générale
-      permettant à chaque utilisateur de supprimer directement
-      l'ensemble de ses données n'est actuellement disponible.
-    </p>
-    <p>
-      Une fonctionnalité de gestion et de suppression ciblée
-      est envisagée pour une prochaine mise à jour, sans date
-      de disponibilité garantie.
-    </p>
-    <p>
-      La base de données est partagée entre plusieurs serveurs.
-      Supprimer le fichier complet entraînerait la perte de données
-      concernant d'autres utilisateurs et serveurs : ce n'est donc
-      pas une méthode de suppression individuelle.
-    </p>
-  </section>
-
-  <section>
-    <h2>6. Avertissements et bannissements</h2>
-    <p>
-      Les avertissements (warns) et les bannissements (bans)
-      sont conservés à des fins de modération.
+      Selon les fonctionnalités utilisées, Elynt peut enregistrer
+      les catégories de données suivantes :
     </p>
     <ul>
       <li>
-        <strong>Warns :</strong> le propriétaire ou les personnes
-        disposant des permissions nécessaires peuvent utiliser
-        une commande permettant d'effacer tous les avertissements
-        enregistrés par Elynt pour leur serveur. Une fois la commande
-        exécutée, ces avertissements ne sont plus conservés dans
-        la base de données.
+        <strong>Modération :</strong> identifiants des serveurs,
+        utilisateurs visés et modérateurs, types de sanctions,
+        motifs, dates et durées.
       </li>
       <li>
-        <strong>Bans :</strong> aucune commande permettant de
-        supprimer l'historique des bannissements n'est actuellement
-        proposée par Elynt.
+        <strong>Bannissements temporaires :</strong> informations
+        nécessaires au suivi et au débannissement automatique.
+      </li>
+      <li>
+        <strong>Tickets :</strong> identifiants de l'auteur,
+        du serveur et du salon, motif, numéro et dates d'ouverture
+        et de fermeture.
+      </li>
+      <li>
+        <strong>Messages privés :</strong> identifiants et noms
+        Discord, contenu des messages, sens du message, dates,
+        identifiants de messages et de salons, ainsi que des liens
+        ou références à des pièces jointes.
+      </li>
+      <li>
+        <strong>Niveaux et expérience :</strong> identifiants
+        des membres et serveurs, XP et dates associées.
+      </li>
+      <li>
+        <strong>Suggestions :</strong> texte, auteur, votes,
+        identifiants des votants, statut et historique des actions.
+      </li>
+      <li>
+        <strong>Giveaways :</strong> organisateur, participants,
+        gagnants, récompenses, critères et dates.
+      </li>
+      <li>
+        <strong>Mini-jeux :</strong> statistiques de parties,
+        victoires, défaites, égalités et dates de mise à jour.
+      </li>
+      <li>
+        <strong>Configuration :</strong> identifiants de serveurs,
+        rôles et salons, ainsi que les paramètres nécessaires
+        au fonctionnement du bot.
+      </li>
+      <li>
+        <strong>Journaux techniques :</strong> certaines erreurs,
+        informations de fonctionnement, noms et identifiants
+        peuvent apparaître dans les journaux locaux.
       </li>
     </ul>
     <p>
-      Pour toute question concernant une sanction, contactez
-      le propriétaire ou l'équipe de modération du serveur concerné.
+      Le contenu des messages publics n'est pas enregistré dans
+      la base de données pour le seul calcul de l'XP. Le panel
+      peut afficher un historique récent de salon accessible,
+      sans que cet historique soit enregistré dans la base
+      SQLite par cette fonctionnalité.
     </p>
-  </section>
+  </article>
 
-  <section>
-    <h2>7. Droits des utilisateurs</h2>
+  <article>
+    <h2>3. Messages privés</h2>
+    <p>
+      Dans la version bêta 0.75, Elynt peut enregistrer localement
+      certaines conversations privées liées au bot. Cela peut
+      inclure les messages reçus et certains messages envoyés
+      par les fonctionnalités du panel.
+    </p>
+    <p>
+      Le système peut également récupérer des messages récents
+      dans une conversation déjà connue lors du redémarrage du bot.
+      Les pièces jointes ne sont pas nécessairement téléchargées,
+      mais leurs liens peuvent être enregistrés.
+    </p>
+    <p>
+      L'accès à ces données est réservé au propriétaire du bot.
+      Cette fonctionnalité est susceptible d'évoluer ou d'être
+      supprimée dans une prochaine version.
+    </p>
+  </article>
+
+  <article>
+    <h2>4. Pourquoi ces données sont-elles utilisées ?</h2>
+    <p>Les données sont utilisées pour permettre notamment :</p>
+    <ul>
+      <li>Le fonctionnement des commandes de modération.</li>
+      <li>Le suivi des sanctions et des bannissements temporaires.</li>
+      <li>La gestion des tickets et des suggestions.</li>
+      <li>Le fonctionnement des niveaux et des mini-jeux.</li>
+      <li>La gestion des giveaways et de leurs participants.</li>
+      <li>La configuration et le fonctionnement des serveurs.</li>
+      <li>Le diagnostic des erreurs et des problèmes techniques.</li>
+    </ul>
+    <p>
+      Les données ne doivent être utilisées que pour les besoins
+      liés au fonctionnement du service et à sa gestion.
+    </p>
+  </article>
+
+  <article>
+    <h2>5. Stockage et conservation</h2>
+    <p>
+      Les principales données locales d'Elynt sont enregistrées
+      dans une base SQLite nommée <code>temp_bans.db</code>.
+      Certaines configurations sont conservées dans
+      <code>config.json</code> et <code>guild_settings.json</code>.
+    </p>
+    <p>
+      Des anciennes bases de données reconnues peuvent également
+      être examinées lors d'une opération de suppression.
+    </p>
+    <p>
+      Les données de sanctions, tickets, messages privés,
+      suggestions, niveaux, participations et statistiques
+      ne disposent pas toutes d'une suppression automatique.
+      Les bannissements temporaires suivent leur échéance
+      de traitement.
+    </p>
+    <p>
+      Les journaux locaux <code>console.log</code> et
+      <code>console.previous.log</code> peuvent contenir des
+      informations techniques. Le journal principal est
+      normalement remplacé ou archivé lorsqu'il dépasse
+      environ 5 Mio au lancement du bot.
+    </p>
+  </article>
+
+  <article>
+    <h2>6. Suppression des données</h2>
+    <p>
+      Elynt propose des commandes destinées à supprimer certaines
+      données locales. Les suppressions doivent être confirmées
+      avant leur exécution.
+    </p>
+
+    <h3>Suppression de ses propres données</h3>
+    <p>
+      La commande <code>/privacy-delete-me</code> permet à un
+      utilisateur de demander la suppression de ses données
+      locales associées à son compte dans les différents serveurs
+      utilisant Elynt.
+    </p>
+
+    <h3>Suppression des données d'un membre</h3>
+    <p>
+      La commande <code>/privacy-delete-member</code> permet
+      une suppression ciblée des données d'un membre dans le
+      serveur actuel. Elle est réservée au propriétaire du serveur
+      par défaut. Les paramètres du serveur peuvent modifier
+      ce niveau d'accès.
+    </p>
+
+    <h3>Suppression des sanctions</h3>
+    <ul>
+      <li>
+        <code>/clearwarns</code> permet d'effacer les avertissements
+        ciblés. Une entrée d'audit relative à l'action de nettoyage
+        est conservée.
+      </li>
+      <li>
+        <code>/clear_sanctions</code> permet d'effacer l'historique
+        local des sanctions d'un membre sur le serveur actuel.
+      </li>
+      <li>
+        <code>/clear-ban-history</code> permet de supprimer les
+        entrées locales d'historique de bannissement et de
+        débannissement ciblées.
+      </li>
+    </ul>
+
+    <p>
+      La suppression de l'historique local d'un bannissement
+      ne débannit pas automatiquement le membre sur Discord.
+    </p>
+
+    <h3>Données concernées</h3>
+    <p>
+      Les opérations de suppression peuvent notamment concerner
+      les sanctions, tickets, messages privés enregistrés,
+      niveaux, suggestions, votes, historiques associés,
+      participations aux giveaways, résultats et statistiques
+      de mini-jeux.
+    </p>
+  </article>
+
+  <article>
+    <h2>7. Limites de la suppression</h2>
+    <p>
+      Les commandes de suppression agissent sur les données
+      locales reconnues par Elynt. Elles ne garantissent pas
+      l'effacement de toutes les copies ou traces existantes.
+    </p>
+    <ul>
+      <li>
+        Les messages, publications et journaux d'audit conservés
+        par Discord ne sont pas supprimés par ces commandes.
+      </li>
+      <li>
+        Les messages présents dans les salons Discord peuvent
+        rester accessibles même après la suppression d'une ligne
+        locale de ticket ou de suggestion.
+      </li>
+      <li>
+        Les sauvegardes de l'hébergeur et les copies externes
+        ne sont pas nécessairement supprimées.
+      </li>
+      <li>
+        Certaines anciennes bases de données dont le format
+        est inconnu peuvent contenir des données non reconnues.
+      </li>
+      <li>
+        Les journaux locaux peuvent être partiellement nettoyés,
+        mais des noms ou d'autres informations peuvent subsister.
+      </li>
+      <li>
+        Les paramètres partagés nécessaires au fonctionnement
+        des serveurs ne sont pas supprimés avec les données
+        personnelles d'un membre.
+      </li>
+    </ul>
+    <p>
+      En cas d'erreur lors d'une opération impliquant plusieurs
+      fichiers, la suppression peut être partielle. Un rapport
+      d'erreur peut alors être produit.
+    </p>
+    <p>
+      Les mécanismes techniques de suppression et de compactage
+      de la base de données ne garantissent pas l'effacement
+      physique de toutes les copies sur le système de fichiers.
+    </p>
+  </article>
+
+  <article>
+    <h2>8. Accès aux données et sécurité</h2>
+    <p>
+      L'accès aux commandes administratives de suppression dépend
+      des permissions définies pour le serveur. La commande
+      personnelle est destinée à l'utilisateur qui la déclenche.
+    </p>
+    <p>
+      Des mesures techniques sont utilisées pour limiter les
+      accès et protéger les fichiers locaux. Toutefois, aucun
+      système informatique ne peut garantir une sécurité absolue.
+    </p>
+  </article>
+
+  <article>
+    <h2>9. Services tiers</h2>
+    <p>
+      Elynt fonctionne sur Discord et utilise les services
+      et interfaces de Discord pour communiquer avec les serveurs,
+      les membres et les fonctionnalités de la plateforme.
+    </p>
+    <p>
+      Les données traitées ou conservées directement par Discord
+      restent soumises aux règles et à la politique de confidentialité
+      de Discord. Les commandes de suppression d'Elynt ne contrôlent
+      pas les données conservées indépendamment par Discord.
+    </p>
+    <p>
+      Pour en savoir plus, consultez la
+      <a href="https://discord.com/privacy" target="_blank" rel="noopener noreferrer">
+        politique de confidentialité de Discord
+      </a>.
+    </p>
+  </article>
+
+  <article>
+    <h2>10. Droits des utilisateurs</h2>
     <p>
       Selon la réglementation applicable, notamment le RGPD,
-      vous pouvez disposer de droits concernant vos données
-      personnelles, comme le droit d'accès, de rectification
-      ou d'effacement, sous réserve des conditions et exceptions
-      prévues par la loi.
+      les personnes concernées peuvent disposer de droits sur
+      leurs données personnelles : accès, rectification,
+      effacement, limitation du traitement, opposition et,
+      lorsque les conditions sont réunies, portabilité.
     </p>
     <p>
-      Pour exercer vos droits ou poser une question, contactez :
+      Pour exercer ces droits, vous pouvez contacter Neloxy Studio :
       <a href="mailto:elynt.support@gmail.com">elynt.support@gmail.com</a>.
-      Chaque demande sera examinée au regard de la réglementation
-      applicable.
     </p>
-  </section>
-
-  <section>
-    <h2>8. Modifications</h2>
     <p>
-      Cette politique peut évoluer à tout moment avec le
-      développement d'Elynt. La date de dernière mise à jour
-      sera indiquée en haut de la page. Les changements importants
-      devront être communiqués aux utilisateurs concernés.
+      Chaque demande sera examinée individuellement au regard
+      de la réglementation applicable. Certaines données peuvent
+      faire l'objet d'obligations ou d'exceptions légales de
+      conservation.
     </p>
-  </section>
+    <p>
+      Si vous estimez que vos droits ne sont pas respectés,
+      vous pouvez également adresser une réclamation à l'autorité
+      de protection des données compétente, notamment la CNIL
+      en France.
+    </p>
+  </article>
 
-  <footer>
-    © 2026 Neloxy Studio — Elynt
-    <p><a href="terms.html">Conditions d'utilisation</a></p>
-  </footer>
+  <article>
+    <h2>11. Modifications de cette politique</h2>
+    <p>
+      Cette politique peut évoluer à tout moment, notamment
+      lorsque de nouvelles fonctionnalités sont ajoutées,
+      modifiées ou supprimées.
+    </p>
+    <p>
+      La date de dernière mise à jour figure en haut de la page.
+      Les changements importants devront être signalés aux
+      utilisateurs concernés dans la mesure du possible.
+    </p>
+  </article>
+
+  <article>
+    <h2>12. Contact</h2>
+    <p>
+      Pour toute question concernant cette politique ou le
+      traitement des données par Elynt :
+    </p>
+    <p>
+      <a href="mailto:elynt.support@gmail.com">elynt.support@gmail.com</a>
+    </p>
+    <p>
+      Neloxy Studio — Elynt<br>
+      Créé par Vurtox
+    </p>
+  </article>
 </main>
+
+<footer>
+  <div class="footer-inner">
+    <span>© 2026 Neloxy Studio — Elynt, créé par Vurtox</span>
+    <span>
+      <a href="index.html">Accueil</a> ·
+      <a href="terms.html">Conditions d'utilisation</a>
+    </span>
+  </div>
+</footer>
 </body>
 </html>
