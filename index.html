@@ -2,56 +2,300 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10121b">
-  <title>Elynt — Site officiel</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0; font-family: Arial, sans-serif;
-      background: #10121b; color: #f3f4f8;
-      min-height: 100vh; display: grid; place-items: center;
-      padding: 24px;
-    }
-    main {
-      max-width: 720px; width: 100%; text-align: center;
-      background: #191c29; border: 1px solid #303448;
-      border-radius: 20px; padding: 48px 28px;
-    }
-    h1 { font-size: 3rem; margin: 0; color: #a78bfa; }
-    p { color: #b9bdcc; line-height: 1.7; }
-    .version { color: #a78bfa; font-weight: bold; }
-    nav { display: grid; gap: 12px; margin-top: 30px; }
-    a {
-      display: block; padding: 15px; border-radius: 10px;
-      background: #292d40; color: white; text-decoration: none;
-    }
-    a:hover { background: #393e58; }
-    footer { margin-top: 30px; font-size: .85rem; color: #858a9d; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090912">
+<meta name="description" content="Découvrez Elynt, un bot Discord développé par Neloxy Studio : modération, mini-jeux, tickets, niveaux et panel intégré.">
+<title>Elynt — Bot Discord</title>
+<style>
+:root {
+  --bg:#090912;
+  --surface:#121321;
+  --surface2:#191a2d;
+  --text:#f5f4ff;
+  --muted:#a6a6bd;
+  --purple:#a12cff;
+  --blue:#00c8e8;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Inter,Segoe UI,Arial,sans-serif;
+}
+a { color:inherit; text-decoration:none; }
+header {
+  position:sticky; top:0; z-index:10;
+  background:#090912eF;
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid #ffffff12;
+}
+.nav {
+  max-width:1150px; margin:auto; padding:15px 22px;
+  display:flex; align-items:center; justify-content:space-between;
+  gap:20px;
+}
+.brand { display:flex; align-items:center; gap:11px; font-weight:800; font-size:21px; }
+.brand img { width:38px; height:38px; object-fit:cover; border-radius:10px; }
+.links { display:flex; align-items:center; gap:22px; color:var(--muted); font-size:14px; }
+.links a:hover { color:white; }
+.btn {
+  display:inline-flex; justify-content:center; align-items:center;
+  padding:13px 20px; border-radius:10px; font-weight:700;
+  transition:.2s; border:1px solid #ffffff20;
+}
+.btn:hover { transform:translateY(-2px); }
+.primary {
+  background:linear-gradient(110deg,#9b25ff,#385eff);
+  color:white; border:0;
+}
+.secondary { background:#ffffff0b; }
+.hero {
+  max-width:1150px; margin:auto; padding:100px 22px 90px;
+  display:grid; grid-template-columns:1.2fr .8fr;
+  align-items:center; gap:50px;
+}
+.tag {
+  display:inline-block; padding:7px 12px; border-radius:30px;
+  background:#a12cff1c; border:1px solid #a12cff55;
+  color:#d5a5ff; font-size:13px; font-weight:700;
+}
+h1 { font-size:clamp(48px,7vw,76px); line-height:1.02; margin:22px 0; letter-spacing:-3px; }
+.gradient {
+  background:linear-gradient(100deg,#bd50ff,#8c68ff,#00d4ed);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.hero p { color:var(--muted); font-size:18px; line-height:1.8; max-width:600px; }
+.actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+.logo-box {
+  display:grid; place-items:center; padding:25px;
+  border-radius:28px; border:1px solid #ffffff18;
+  background:radial-gradient(circle at 50% 40%,#7424b833,transparent 65%),var(--surface);
+  box-shadow:0 20px 90px #6c22bb22;
+}
+.logo-box img { width:100%; max-width:390px; border-radius:16px; }
+section { padding:75px 22px; }
+.section-inner { max-width:1150px; margin:auto; }
+.section-title { text-align:center; margin-bottom:42px; }
+.section-title h2 { font-size:36px; margin:0 0 12px; }
+.section-title p { color:var(--muted); margin:0; line-height:1.7; }
+.features {
+  display:grid; grid-template-columns:repeat(3,1fr); gap:17px;
+}
+.feature {
+  background:var(--surface); border:1px solid #ffffff12;
+  border-radius:17px; padding:25px;
+  transition:.2s;
+}
+.feature:hover { transform:translateY(-4px); border-color:#a12cff77; }
+.feature .emoji { font-size:28px; }
+.feature h3 { margin:17px 0 9px; }
+.feature p { color:var(--muted); line-height:1.7; font-size:14px; margin:0; }
+.config {
+  background:linear-gradient(120deg,#17132b,#111b2c);
+  border:1px solid #ffffff15; border-radius:22px;
+  padding:35px; display:grid; grid-template-columns:1fr 1fr; gap:30px;
+}
+.config h2 { margin-top:0; }
+.config p,.config li { color:var(--muted); line-height:1.8; }
+.command {
+  display:inline-block; padding:7px 11px; border-radius:8px;
+  background:#090912; color:#d8b5ff; font-family:monospace;
+}
+.community {
+  display:grid; grid-template-columns:1fr 350px; gap:40px;
+  align-items:center; justify-content:center;
+  background:var(--surface); border:1px solid #ffffff12;
+  border-radius:22px; padding:35px;
+}
+.community p { color:var(--muted); line-height:1.8; }
+.community iframe {
+  width:350px; height:500px; max-width:100%;
+  border:0; border-radius:12px;
+}
+.contact {
+  text-align:center; border-radius:22px; padding:45px 20px;
+  background:linear-gradient(110deg,#7624ba44,#164d9c44);
+  border:1px solid #ffffff17;
+}
+.contact p { color:var(--muted); }
+footer {
+  border-top:1px solid #ffffff12; padding:30px 22px;
+  color:var(--muted); font-size:13px;
+}
+.footer-inner {
+  max-width:1150px; margin:auto; display:flex;
+  justify-content:space-between; flex-wrap:wrap; gap:15px;
+}
+.footer-links { display:flex; flex-wrap:wrap; gap:18px; }
+.footer-links a:hover { color:white; }
+@media(max-width:800px) {
+  .hero { grid-template-columns:1fr; padding-top:65px; text-align:center; }
+  .hero p { margin:auto; }
+  .actions { justify-content:center; }
+  .logo-box { max-width:440px; margin:auto; }
+  .features { grid-template-columns:repeat(2,1fr); }
+  .community { grid-template-columns:1fr; justify-items:center; text-align:center; }
+  .config { grid-template-columns:1fr; }
+}
+@media(max-width:520px) {
+  .links { display:none; }
+  .features { grid-template-columns:1fr; }
+  .section-title h2 { font-size:29px; }
+  .community { padding:22px 12px; }
+  .community iframe { width:100%; }
+}
+</style>
 </head>
 <body>
-  <main>
-    <h1>Elynt</h1>
-    <p class="version">Version bêta 0.75</p>
-    <p>
-      Elynt est un bot Discord développé pour proposer
-      des fonctionnalités de gestion, de modération
-      et d'animation aux serveurs Discord.
-    </p>
 
-    <nav>
+<header>
+  <nav class="nav">
+    <a class="brand" href="#">
+      <img src="logo.webp" alt="Logo Elynt">
+      Elynt
+    </a>
+    <div class="links">
+      <a href="#features">Fonctionnalités</a>
+      <a href="#configuration">Configuration</a>
+      <a href="#community">Communauté</a>
+      <a href="privacy.html">Confidentialité</a>
+    </div>
+    <a class="btn primary" href="https://discord.com/oauth2/authorize?client_id=1128983047367307347">
+      Ajouter Elynt
+    </a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div>
+    <span class="tag">VERSION BÊTA · 0.75</span>
+    <h1>Votre serveur.<br><span class="gradient">Votre Elynt.</span></h1>
+    <p>
+      Un bot Discord conçu pour accompagner votre communauté.
+      Modération, mini-jeux, tickets, niveaux et outils de gestion :
+      retrouvez l'essentiel directement sur votre serveur.
+    </p>
+    <div class="actions">
+      <a class="btn primary" href="https://discord.com/oauth2/authorize?client_id=1128983047367307347">＋ Ajouter à Discord</a>
+      <a class="btn secondary" href="https://discord.gg/WcKXKHbf7u">Rejoindre la communauté</a>
+    </div>
+  </div>
+  <div class="logo-box">
+    <img src="logo.webp" alt="Logo officiel d'Elynt">
+  </div>
+</section>
+
+<section id="features">
+  <div class="section-inner">
+    <div class="section-title">
+      <h2>Tout ce qu'il faut, <span class="gradient">au même endroit.</span></h2>
+      <p>Découvrez les fonctionnalités actuellement disponibles dans Elynt.</p>
+    </div>
+
+    <div class="features">
+      <article class="feature">
+        <div class="emoji">🛡️</div>
+        <h3>Modération</h3>
+        <p>Bannissez, expulsez ou avertissez les membres grâce aux commandes de modération. Les sanctions peuvent être envoyées en message privé et apparaître dans les logs configurés.</p>
+      </article>
+      <article class="feature">
+        <div class="emoji">🎮</div>
+        <h3>Mini-jeux</h3>
+        <p>Jouez au chifoumi ou au morpion, contre un autre membre ou directement contre Elynt.</p>
+      </article>
+      <article class="feature">
+        <div class="emoji">🖼️</div>
+        <h3>Devine l'image</h3>
+        <p>Testez vos connaissances avec trois thèmes : Geometry Dash, Yokai et Pokémon. Retrouvez le nom du niveau ou du personnage à partir de son image.</p>
+      </article>
+      <article class="feature">
+        <div class="emoji">🎫</div>
+        <h3>Tickets</h3>
+        <p>Offrez aux membres un moyen de contacter l'équipe de votre serveur grâce à un système de tickets.</p>
+      </article>
+      <article class="feature">
+        <div class="emoji">⭐</div>
+        <h3>Niveaux & XP</h3>
+        <p>Valorisez l'activité de votre communauté avec un système d'expérience et de progression.</p>
+      </article>
+      <article class="feature">
+        <div class="emoji">⚙️</div>
+        <h3>Panel intégré</h3>
+        <p>Configurez les principales options de votre serveur directement depuis Discord avec la commande dédiée.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="configuration">
+  <div class="section-inner">
+    <div class="config">
+      <div>
+        <span class="tag">PRISE EN MAIN</span>
+        <h2>Configurez Elynt en quelques étapes.</h2>
+        <p>Après avoir invité Elynt, lancez la commande suivante sur votre serveur :</p>
+        <span class="command">/elynt-panel</span>
+      </div>
+      <div>
+        <h3>Les réglages du serveur</h3>
+        <ul>
+          <li>Choisissez le rôle Fondateur.</li>
+          <li>Choisissez le rôle Modérateur.</li>
+          <li>Définissez le salon des logs.</li>
+        </ul>
+        <p>Le salon des logs permet de retrouver les actions effectuées avec Elynt sur votre serveur.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="community">
+  <div class="section-inner">
+    <div class="community">
+      <div>
+        <span class="tag">REJOIGNEZ-NOUS</span>
+        <h2>Une question ? Une idée ?</h2>
+        <p>
+          Retrouvez la communauté officielle d'Elynt sur Discord.
+          Discutez du bot, partagez vos retours et suivez son évolution.
+        </p>
+        <a class="btn primary" href="https://discord.gg/WcKXKHbf7u">Rejoindre le Discord officiel</a>
+      </div>
+      <iframe
+        src="https://discord.com/widget?id=1577968394307772458&theme=dark"
+        title="Widget du serveur Discord officiel d'Elynt"
+        allowtransparency="true"
+        sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="contact">
+      <h2>Besoin d'assistance ?</h2>
+      <p>Le support Elynt est disponible par e-mail.</p>
+      <a class="btn primary" href="mailto:elynt.support@gmail.com">Contacter le support</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>© 2026 Neloxy Studio · Elynt — Créé par Vurtox</div>
+    <div class="footer-links">
       <a href="terms.html">Conditions d'utilisation</a>
       <a href="privacy.html">Politique de confidentialité</a>
-      <a href="mailto:elynt.support@gmail.com">Contacter le support</a>
-    </nav>
+      <a href="mailto:elynt.support@gmail.com">Support</a>
+    </div>
+  </div>
+</footer>
 
-    <footer>
-      Développé par <strong>Neloxy Studio</strong><br>
-      Créé par Vurtox<br>
-      © 2026 Neloxy Studio
-    </footer>
-  </main>
 </body>
 </html>
